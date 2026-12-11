@@ -1,0 +1,12 @@
+{
+  "name": "house-bot-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server that exposes House Bot tasks to Claude Duet",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  }
+}
